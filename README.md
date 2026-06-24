@@ -35,7 +35,7 @@ Make sure you have Node.js and npm installed.
 
 1. **Clone the repository** (if you haven't already):
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/kushalkumar-shaw/QuizMaster.git
    cd QuizMaster
    ```
 
